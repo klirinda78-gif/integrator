@@ -1,0 +1,152 @@
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интегратор умных зданий</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f4f7fa; color: #1e2a3a; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero */
+    .hero { background: #0a1e2f; padding: 80px 0; }
+    .hero h1 {
+      font-size: clamp(2.4rem, 7vw, 4.2rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff, #f0b429);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero .subhead { color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 20px 0; }
+    .tagline { background: #f0b429; color: #0a1e2f; padding: 8px 28px; border-radius: 40px; font-weight: 700; display: inline-block; }
+
+    /* Секции */
+    section { padding: 60px 0; }
+    .section-title { font-size: 2.2rem; font-weight: 700; color: #0a1e2f; }
+    .section-title::after { content: ''; display: block; width: 70px; height: 4px; background: #f0b429; margin-top: 10px; }
+    .section-sub { font-size: 1.05rem; color: #4a5b6e; max-width: 750px; margin-bottom: 40px; }
+
+    /* Карточки */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+    .card {
+      background: #fff; padding: 30px 24px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      transition: 0.3s; border-bottom: 4px solid transparent;
+    }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 16px 40px rgba(0,0,0,0.12); border-bottom-color: #f0b429; }
+    .card .icon { font-size: 2.6rem; display: block; margin-bottom: 12px; }
+    .card h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .card p { color: #4a5b6e; }
+
+    /* Кейсы */
+    .case { background: #fff; border-radius: 16px; padding: 24px; border-left: 6px solid #f0b429; box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+    .case .title { font-weight: 700; font-size: 1.2rem; }
+    .case .desc { color: #4a5b6e; }
+    .tag { background: #eef2f7; padding: 4px 14px; border-radius: 30px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin-top: 8px; }
+
+    /* Теги */
+    .tags { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; background: #fff; padding: 30px 24px; border-radius: 16px; }
+    .tags span { background: #eef2f7; padding: 10px 24px; border-radius: 40px; font-weight: 600; transition: 0.2s; }
+    .tags span:hover { background: #f0b429; transform: scale(1.05); }
+
+    /* CTA */
+    .cta { background: #0a1e2f; border-radius: 16px; padding: 50px 30px; text-align: center; margin: 30px 0; }
+    .cta h2 { color: #fff; font-size: 2rem; }
+    .cta p { color: rgba(255,255,255,0.85); max-width: 600px; margin: 16px auto 28px; }
+    .btn { background: #f0b429; color: #0a1e2f; padding: 14px 42px; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-block; transition: 0.3s; }
+    .btn:hover { background: #d49d1f; transform: scale(1.04); }
+
+    /* Футер */
+    footer { background: #e9edf2; padding: 30px 0; text-align: center; margin-top: 30px; }
+    .footer-contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 40px; margin: 12px 0; }
+
+    @media (max-width: 768px) {
+      .hero { padding: 50px 0; }
+      .grid { grid-template-columns: 1fr; }
+      .footer-contacts { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <h1>Будущее зданий —<br>в ваших руках</h1>
+    <div class="subhead">Мы создаём интеллектуальные экосистемы, где комфорт, безопасность и энергоэффективность становятся единым целым.</div>
+    <span class="tagline">Передовые технологии · Европейское качество</span>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="container">
+      <h2 class="section-title">Кто мы</h2>
+      <p style="font-size:1.05rem; max-width:850px;">Интегратор умных зданий — команда экспертов в области автоматизированных систем управления зданиями (BMS). Мы объединяем лучшие европейские бренды и самые современные технологии, чтобы превратить ваши объекты в «живые», адаптивные и экономичные системы.</p>
+    </div>
+  </section>
+
+  <section style="background:#f4f7fa;">
+    <div class="container">
+      <h2 class="section-title">Наши услуги</h2>
+      <p class="section-sub">Полный цикл — от аудита до круглосуточной поддержки.</p>
+      <div class="grid">
+        <div class="card"><span class="icon">🖥️</span><h3>Проектирование</h3><p>Индивидуальные решения под ваши задачи.</p></div>
+        <div class="card"><span class="icon">🔧</span><h3>Монтаж и интеграция</h3><p>Объединяем оборудование в единую платформу.</p></div>
+        <div class="card"><span class="icon">📊</span><h3>Пусконаладка и софт</h3><p>Настройка алгоритмов и диспетчерских пунктов.</p></div>
+        <div class="card"><span class="icon">🛠️</span><h3>Сервис и мониторинг</h3><p>Гарантийное обслуживание и удалённая диагностика.</p></div>
+        <div class="card"><span class="icon">🌐</span><h3>Интеграция с IoT</h3><p>Протоколы BACnet, Modbus, KNX, MQTT.</p></div>
+        <div class="card"><span class="icon">📈</span><h3>Энергоменеджмент</h3><p>Снижение затрат до 40%.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Наши проекты</h2>
+      <p class="section-sub">Более 120 реализованных объектов.</p>
+      <div class="grid">
+        <div class="case"><div class="title">🏢 Бизнес-центр «Невский»</div><div class="desc">Полная автоматизация инженерных систем.</div><span class="tag">Офисная недвижимость</span></div>
+        <div class="case"><div class="title">🏨 Отель «Метрополь»</div><div class="desc">Умное управление климатом и освещением.</div><span class="tag">Гостиничный бизнес</span></div>
+        <div class="case"><div class="title">🏭 Логистический парк «Северный»</div><div class="desc">Автоматизация вентиляции и безопасности.</div><span class="tag">Промышленность</span></div>
+        <div class="case"><div class="title">🏥 Медицинский центр «Здоровье»</div><div class="desc">Прецизионное управление HVAC.</div><span class="tag">Медицина</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#f4f7fa;">
+    <div class="container">
+      <h2 class="section-title">Технологии и бренды</h2>
+      <p class="section-sub">Работаем только с проверенными европейскими производителями.</p>
+      <div class="tags">
+        <span>Siemens</span><span>Schneider Electric</span><span>Honeywell</span><span>ABB</span>
+        <span>Legrand</span><span>Bosch</span><span>Phoenix Contact</span><span>Wago</span>
+        <span>Beckhoff</span><span>BACnet</span><span>KNX</span><span>Modbus</span>
+        <span>MQTT</span><span>Digital Twin</span><span>AI & ML</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cta">
+      <h2>Готовы сделать ваше здание умным?</h2>
+      <p>Свяжитесь с нами для консультации, и мы предложим оптимальное решение.</p>
+      <a href="#" class="btn">Получить коммерческое предложение</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="font-weight:700; font-size:1.1rem;">ООО «Интегратор Умных Зданий»</div>
+    <div class="footer-contacts">
+      <span>📞 +7 (495) 123-45-67</span>
+      <span>✉️ info@smartbuild.ru</span>
+      <span>📍 Москва, ул. Технопарк, д. 12</span>
+    </div>
+    <div style="font-size:0.85rem; color:#6a7b8c; margin-top:10px;">© 2026 Все права защищены. Работаем с лучшими европейскими брендами.</div>
+  </div>
+</footer>
+
+</body>
+</html>
